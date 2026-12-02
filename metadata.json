@@ -1,0 +1,6 @@
+{
+  "name": "GuideMatch AI",
+  "description": "Fair, explainable final-year project guide allocator for student cohorts and faculty capacity balancing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

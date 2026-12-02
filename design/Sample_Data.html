@@ -1,0 +1,403 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sample Data — GuideMatch AI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d07d1f2066985977===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#005C55',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F766E',
+        'light-on-primary-container': '#A3FAEF',
+        'light-secondary': '#B80938',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDADB',
+        'light-on-secondary-container': '#67001B',
+        'light-tertiary': '#7F4025',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDBCE',
+        'light-on-tertiary-container': '#552007',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F4F7F9',
+        'light-on-background': '#181C1C',
+        'light-surface': '#F7FAF8',
+        'light-surface-dim': '#D7DBD9',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F4F3',
+        'light-surface-container': '#EBEFED',
+        'light-surface-container-high': '#E5E9E7',
+        'light-surface-container-highest': '#E0E3E1',
+        'light-on-surface': '#181C1C',
+        'light-surface-variant': '#D9E5E2',
+        'light-on-surface-variant': '#3E4947',
+        'light-outline': '#6E7977',
+        'light-outline-variant': '#BDC9C6',
+        'light-inverse-surface': '#2D3130',
+        'light-inverse-on-surface': '#EEF1F0',
+        'light-inverse-primary': '#80D5CB',
+        'dark-primary': '#80D5CB',
+        'dark-on-primary': '#003733',
+        'dark-primary-container': '#0F766E',
+        'dark-on-primary-container': '#A3FAEF',
+        'dark-secondary': '#FFB2B7',
+        'dark-on-secondary': '#67001B',
+        'dark-secondary-container': '#920029',
+        'dark-on-secondary-container': '#FFDADB',
+        'dark-tertiary': '#FFB598',
+        'dark-on-tertiary': '#552007',
+        'dark-tertiary-container': '#72361B',
+        'dark-on-tertiary-container': '#FFDBCE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101414',
+        'dark-on-background': '#E0E3E1',
+        'dark-surface': '#101414',
+        'dark-surface-dim': '#101414',
+        'dark-surface-bright': '#363A39',
+        'dark-surface-container-lowest': '#0B0F0E',
+        'dark-surface-container-low': '#181C1C',
+        'dark-surface-container': '#1C2020',
+        'dark-surface-container-high': '#262B2A',
+        'dark-surface-container-highest': '#313635',
+        'dark-on-surface': '#E0E3E1',
+        'dark-surface-variant': '#3E4947',
+        'dark-on-surface-variant': '#BDC9C6',
+        'dark-outline': '#889391',
+        'dark-outline-variant': '#3E4947',
+        'dark-inverse-surface': '#E0E3E1',
+        'dark-inverse-on-surface': '#2D3130',
+        'dark-inverse-primary': '#006A63',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '20px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Syne"', 'sans-serif'],
+        'headline': ['"Syne"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;family=Syne:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body min-h-screen antialiased">
+
+  <!-- Shared App Shell Header -->
+  <header class="bg-light-surface-container-lowest border-b border-light-outline-variant sticky top-0 z-20">
+    <div class="max-w-[1440px] mx-auto px-page-margin py-3 flex flex-wrap items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">hub</span>
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <h1 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">GuideMatch AI</h1>
+            <span class="px-2 py-0.5 rounded-sm bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant font-mono text-mono-sm" data-design-text-token="mono-sm">Cohort 2026</span>
+          </div>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Final-Year Project Guide Allocator · 40 Students · 12 Faculty Guides</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../allocation-dashboard/AllocationDashboard.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded bg-light-primary text-light-on-primary border border-light-primary hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">auto_awesome</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Run AI Allocation</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Primary 5-Page Navigation -->
+    <nav aria-label="Primary navigation" class="max-w-[1440px] mx-auto px-page-margin flex items-center gap-6 border-t border-light-outline-variant/60 overflow-x-auto">
+      <a href="../home/Home.html" class="inline-flex items-center gap-2 py-3 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg whitespace-nowrap transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">home</span>
+        <span data-design-text-token="label-lg">Home</span>
+      </a>
+      <a href="../allocation-dashboard/AllocationDashboard.html" class="inline-flex items-center gap-2 py-3 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg whitespace-nowrap transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">table_rows</span>
+        <span data-design-text-token="label-lg">Allocations</span>
+      </a>
+      <a href="../faculty-workload/FacultyWorkload.html" class="inline-flex items-center gap-2 py-3 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg whitespace-nowrap transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">groups</span>
+        <span data-design-text-token="label-lg">Faculty Workload</span>
+      </a>
+      <a href="../fairness-weights/FairnessWeights.html" class="inline-flex items-center gap-2 py-3 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg whitespace-nowrap transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">tune</span>
+        <span data-design-text-token="label-lg">Fairness &amp; Weights</span>
+      </a>
+      <a href="../sample-data/SampleData.html" aria-current="page" class="inline-flex items-center gap-2 py-3 border-b-2 border-light-primary text-light-primary font-label text-label-lg whitespace-nowrap transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">database</span>
+        <span data-design-text-token="label-lg">Sample Data</span>
+      </a>
+    </nav>
+  </header>
+
+  <main class="max-w-[1440px] mx-auto px-page-margin py-gutter-xl flex flex-col gap-gutter-lg">
+    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm border-b border-light-outline-variant pb-4">
+      <div>
+        <h2 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Sample Cohort Dataset &amp; Assumptions</h2>
+        <p class="font-body font-normal text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Realistic synthetic dataset of 40 final-year students and 12 faculty guides used to test fairness and capacity constraints.</p>
+      </div>
+      <div class="flex items-center gap-2">
+        <button id="showStudentsBtn" type="button" class="px-3 py-1.5 rounded bg-light-primary text-light-on-primary border border-light-primary font-label text-label-lg">Students (40)</button>
+        <button id="showFacultyBtn" type="button" class="px-3 py-1.5 rounded bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-low">Faculty (12)</button>
+      </div>
+    </div>
+
+    <!-- Modeling Assumptions -->
+    <section aria-label="Modeling Assumptions" class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-md grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <div>
+        <div class="font-label text-label-sm uppercase text-light-on-surface-variant">Cohort Size</div>
+        <div class="font-body text-body-sm text-light-on-surface mt-0.5">40 final-year students · 12 faculty guides (42 total slots)</div>
+      </div>
+      <div>
+        <div class="font-label text-label-sm uppercase text-light-on-surface-variant">Preference Input</div>
+        <div class="font-body text-body-sm text-light-on-surface mt-0.5">Each student ranks top 3 guides + 2–3 research interest tags</div>
+      </div>
+      <div>
+        <div class="font-label text-label-sm uppercase text-light-on-surface-variant">Capacity Cap</div>
+        <div class="font-body text-body-sm text-light-on-surface mt-0.5">Strict hard limit of 3–4 students per guide (zero overflow)</div>
+      </div>
+      <div>
+        <div class="font-label text-label-sm uppercase text-light-on-surface-variant">Tie-Breaker</div>
+        <div class="font-body text-body-sm text-light-on-surface mt-0.5">Academic standing (CGPA) resolves contested 1st-choice slots</div>
+      </div>
+    </section>
+
+    <div id="studentsTable" class="bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden">
+      <table class="w-full text-left border-collapse">
+        <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+          <tr>
+            <th scope="col" class="px-4 py-3 font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Student</th>
+            <th scope="col" class="px-4 py-3 font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">CGPA</th>
+            <th scope="col" class="px-4 py-3 font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Project Interests</th>
+            <th scope="col" class="px-4 py-3 font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Ranked Guide Preferences</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-light-outline-variant font-body text-body-sm">
+          <tr>
+            <td class="px-4 py-3 font-title text-title-md text-light-on-surface">Aarav Sharma</td>
+            <td class="px-4 py-3 font-mono text-mono-sm tabular-nums">9.1</td>
+            <td class="px-4 py-3 text-light-on-surface-variant">NLP, Transformers</td>
+            <td class="px-4 py-3 text-light-on-surface">1. Dr. Meera Nair · 2. Prof. R. Iyer · 3. Dr. S. Kulkarni</td>
+          </tr>
+          <tr>
+            <td class="px-4 py-3 font-title text-title-md text-light-on-surface">Diya Menon</td>
+            <td class="px-4 py-3 font-mono text-mono-sm tabular-nums">8.8</td>
+            <td class="px-4 py-3 text-light-on-surface-variant">Computer Vision, Edge AI</td>
+            <td class="px-4 py-3 text-light-on-surface">1. Prof. Vikram Rao · 2. Dr. Ananya Sen · 3. Dr. K. Verma</td>
+          </tr>
+          <tr>
+            <td class="px-4 py-3 font-title text-title-md text-light-on-surface">Rohan Verma</td>
+            <td class="px-4 py-3 font-mono text-mono-sm tabular-nums">8.4</td>
+            <td class="px-4 py-3 text-light-on-surface-variant">Distributed Systems, Go</td>
+            <td class="px-4 py-3 text-light-on-surface">1. Dr. Arvind Kulkarni · 2. Prof. Priya Joshi · 3. Dr. R. Bose</td>
+          </tr>
+          <tr>
+            <td class="px-4 py-3 font-title text-title-md text-light-on-surface">Ananya Gupta</td>
+            <td class="px-4 py-3 font-mono text-mono-sm tabular-nums">9.3</td>
+            <td class="px-4 py-3 text-light-on-surface-variant">LLM Safety, Alignment</td>
+            <td class="px-4 py-3 text-light-on-surface">1. Dr. Meera Nair · 2. Dr. S. Chatterjee · 3. Prof. R. Iyer</td>
+          </tr>
+          <tr>
+            <td class="px-4 py-3 font-title text-title-md text-light-on-surface">Siddharth Nair</td>
+            <td class="px-4 py-3 font-mono text-mono-sm tabular-nums">7.9</td>
+            <td class="px-4 py-3 text-light-on-surface-variant">Cloud Security, Zero Trust</td>
+            <td class="px-4 py-3 text-light-on-surface">1. Dr. Arvind Kulkarni · 2. Prof. Priya Joshi · 3. Dr. K. Verma</td>
+          </tr>
+          <tr>
+            <td class="px-4 py-3 font-title text-title-md text-light-on-surface">Ishita Roy</td>
+            <td class="px-4 py-3 font-mono text-mono-sm tabular-nums">8.6</td>
+            <td class="px-4 py-3 text-light-on-surface-variant">Healthcare ML, Time Series</td>
+            <td class="px-4 py-3 text-light-on-surface">1. Dr. Ananya Sen · 2. Dr. Meera Nair · 3. Prof. Vikram Rao</td>
+          </tr>
+          <tr>
+            <td class="px-4 py-3 font-title text-title-md text-light-on-surface">Karthik Subramanian</td>
+            <td class="px-4 py-3 font-mono text-mono-sm tabular-nums">8.1</td>
+            <td class="px-4 py-3 text-light-on-surface-variant">Graph Neural Networks</td>
+            <td class="px-4 py-3 text-light-on-surface">1. Dr. Meera Nair · 2. Dr. S. Chatterjee · 3. Prof. R. Iyer</td>
+          </tr>
+          <tr>
+            <td class="px-4 py-3 font-title text-title-md text-light-on-surface">Tanvi Deshpande</td>
+            <td class="px-4 py-3 font-mono text-mono-sm tabular-nums">7.6</td>
+            <td class="px-4 py-3 text-light-on-surface-variant">Data Engineering, ETL</td>
+            <td class="px-4 py-3 text-light-on-surface">1. Dr. Arvind Kulkarni · 2. Dr. S. Chatterjee · 3. Prof. R. Iyer</td>
+          </tr>
+          <tr>
+            <td class="px-4 py-3 font-title text-title-md text-light-on-surface">Kabir Deshmukh</td>
+            <td class="px-4 py-3 font-mono text-mono-sm tabular-nums">8.2</td>
+            <td class="px-4 py-3 text-light-on-surface-variant">Quantum Computing, Qiskit</td>
+            <td class="px-4 py-3 text-light-on-surface">1. Dr. K. Verma · 2. Dr. R. Bose · 3. Dr. Ananya Sen</td>
+          </tr>
+          <tr>
+            <td class="px-4 py-3 font-title text-title-md text-light-on-surface">Neha Kulkarni</td>
+            <td class="px-4 py-3 font-mono text-mono-sm tabular-nums">7.4</td>
+            <td class="px-4 py-3 text-light-on-surface-variant">Embedded Systems, RTOS</td>
+            <td class="px-4 py-3 text-light-on-surface">1. Prof. Vikram Rao · 2. Dr. K. Verma · 3. Dr. Arvind Kulkarni</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div id="facultyTable" class="hidden bg-light-surface-container-lowest border border-light-outline-variant rounded overflow-hidden">
+      <table class="w-full text-left border-collapse">
+        <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+          <tr>
+            <th scope="col" class="px-4 py-3 font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Faculty Guide</th>
+            <th scope="col" class="px-4 py-3 font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Areas of Expertise</th>
+            <th scope="col" class="px-4 py-3 font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Max Capacity</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-light-outline-variant font-body text-body-sm">
+          <tr>
+            <td class="px-4 py-3 font-title text-title-md text-light-on-surface">Dr. Meera Nair</td>
+            <td class="px-4 py-3 text-light-on-surface-variant">NLP, Large Language Models, Information Retrieval</td>
+            <td class="px-4 py-3 font-mono text-mono-sm tabular-nums">4 students</td>
+          </tr>
+          <tr>
+            <td class="px-4 py-3 font-title text-title-md text-light-on-surface">Prof. Vikram Rao</td>
+            <td class="px-4 py-3 text-light-on-surface-variant">Computer Vision, Edge AI, Embedded Systems</td>
+            <td class="px-4 py-3 font-mono text-mono-sm tabular-nums">4 students</td>
+          </tr>
+          <tr>
+            <td class="px-4 py-3 font-title text-title-md text-light-on-surface">Dr. Arvind Kulkarni</td>
+            <td class="px-4 py-3 text-light-on-surface-variant">Distributed Systems, Cloud Architecture, Go</td>
+            <td class="px-4 py-3 font-mono text-mono-sm tabular-nums">4 students</td>
+          </tr>
+          <tr>
+            <td class="px-4 py-3 font-title text-title-md text-light-on-surface">Dr. Ananya Sen</td>
+            <td class="px-4 py-3 text-light-on-surface-variant">Biomedical ML, Healthcare Time Series</td>
+            <td class="px-4 py-3 font-mono text-mono-sm tabular-nums">4 students</td>
+          </tr>
+          <tr>
+            <td class="px-4 py-3 font-title text-title-md text-light-on-surface">Dr. S. Chatterjee</td>
+            <td class="px-4 py-3 text-light-on-surface-variant">Graph Neural Networks, Combinatorial Optimization</td>
+            <td class="px-4 py-3 font-mono text-mono-sm tabular-nums">4 students</td>
+          </tr>
+          <tr>
+            <td class="px-4 py-3 font-title text-title-md text-light-on-surface">Prof. Priya Joshi</td>
+            <td class="px-4 py-3 text-light-on-surface-variant">Cloud Security, Zero Trust, Network Protocols</td>
+            <td class="px-4 py-3 font-mono text-mono-sm tabular-nums">3 students</td>
+          </tr>
+          <tr>
+            <td class="px-4 py-3 font-title text-title-md text-light-on-surface">Prof. R. Iyer</td>
+            <td class="px-4 py-3 text-light-on-surface-variant">Data Engineering, ETL Pipelines, Analytics</td>
+            <td class="px-4 py-3 font-mono text-mono-sm tabular-nums">4 students</td>
+          </tr>
+          <tr>
+            <td class="px-4 py-3 font-title text-title-md text-light-on-surface">Dr. K. Verma</td>
+            <td class="px-4 py-3 text-light-on-surface-variant">Quantum Computing, Qiskit, Quantum Algorithms</td>
+            <td class="px-4 py-3 font-mono text-mono-sm tabular-nums">4 students</td>
+          </tr>
+          <tr>
+            <td class="px-4 py-3 font-title text-title-md text-light-on-surface">Dr. R. Bose</td>
+            <td class="px-4 py-3 text-light-on-surface-variant">Robotics, Control Systems, Autonomous Navigation</td>
+            <td class="px-4 py-3 font-mono text-mono-sm tabular-nums">4 students</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <script>
+    const sBtn = document.getElementById("showStudentsBtn");
+    const fBtn = document.getElementById("showFacultyBtn");
+    const sTbl = document.getElementById("studentsTable");
+    const fTbl = document.getElementById("facultyTable");
+
+    sBtn.addEventListener("click", () => {
+      sTbl.classList.remove("hidden");
+      fTbl.classList.add("hidden");
+      sBtn.className = "px-3 py-1.5 rounded bg-light-primary text-light-on-primary border border-light-primary font-label text-label-lg";
+      fBtn.className = "px-3 py-1.5 rounded bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-low";
+    });
+    fBtn.addEventListener("click", () => {
+      fTbl.classList.remove("hidden");
+      sTbl.classList.add("hidden");
+      fBtn.className = "px-3 py-1.5 rounded bg-light-primary text-light-on-primary border border-light-primary font-label text-label-lg";
+      sBtn.className = "px-3 py-1.5 rounded bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-low";
+    });
+  </script>
+
+
+</body></html>
